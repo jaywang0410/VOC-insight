@@ -6,7 +6,7 @@ import { useProjectStore } from '@/stores/project-store';
 import { ProjectCard } from '@/components/project-card';
 import { Sparkles, Plus, Upload } from 'lucide-react';
 import { generateId } from '@/lib/id';
-import { extractFileContent } from '@/lib/file-upload';
+import { extractFileContent } from '@/lib/upload/file-upload';
 import type { ChatMessage } from '@/types';
 
 export default function Home() {

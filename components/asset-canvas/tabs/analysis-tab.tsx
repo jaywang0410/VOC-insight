@@ -2,7 +2,7 @@
 
 import { useProjectStore } from '@/stores/project-store';
 import { AnalysisDashboard } from '@/components/asset-editors/analysis-dashboard';
-import { exportAnalysisPPT } from '@/lib/export-ppt';
+import { exportAnalysisPPT } from '@/lib/export/export-ppt';
 import type { QuestionnaireData } from '@/components/asset-editors/questionnaire-editor';
 
 interface AnalysisTabProps {

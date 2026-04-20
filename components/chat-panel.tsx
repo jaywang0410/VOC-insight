@@ -9,7 +9,7 @@ import { useRalphLoop } from './chat/use-ralph-loop';
 import { ChatMessageItem } from './chat/chat-message-item';
 import { ChatInput } from './chat/chat-input';
 import { generateId } from '@/lib/id';
-import { extractSmartActions, detectAssetType } from '@/lib/smart-actions';
+import { extractSmartActions, detectAssetType } from '@/lib/ai/smart-actions';
 import type { ChatMessage, SmartAction, Asset } from '@/types';
 
 export function ChatPanel({ projectId }: { projectId: string }) {

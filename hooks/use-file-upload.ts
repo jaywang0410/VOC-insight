@@ -2,7 +2,7 @@
 
 import { useState, useCallback } from 'react';
 import { useProjectStore } from '@/stores/project-store';
-import { extractFileContent } from '@/lib/file-upload';
+import { extractFileContent } from '@/lib/upload/file-upload';
 import { generateId } from '@/lib/id';
 import type { ChatMessage, Attachment } from '@/types';
 

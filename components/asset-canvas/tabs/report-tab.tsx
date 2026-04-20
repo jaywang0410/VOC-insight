@@ -2,7 +2,7 @@
 
 import { useProjectStore } from '@/stores/project-store';
 import { PlanEditor } from '@/components/asset-editors/plan-editor';
-import { exportReportPPT } from '@/lib/export-ppt';
+import { exportReportPPT } from '@/lib/export/export-ppt';
 
 interface ReportTabProps {
   projectId: string;
