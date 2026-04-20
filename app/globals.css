@@ -1,0 +1,66 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  .theme {
+    --font-heading: 'Inter', var(--font-sans);
+    --font-sans: 'Inter', var(--font-sans);
+  }
+  :root {
+    /* Linear Dark Theme - forced dark */
+    --background: #08090a;
+    --foreground: #f7f8f8;
+    --card: #191a1b;
+    --card-foreground: #f7f8f8;
+    --popover: #191a1b;
+    --popover-foreground: #f7f8f8;
+    --primary: #5e6ad2;
+    --primary-foreground: #ffffff;
+    --secondary: rgba(255, 255, 255, 0.04);
+    --secondary-foreground: #d0d6e0;
+    --muted: #0f1011;
+    --muted-foreground: #8a8f98;
+    --accent: #7170ff;
+    --accent-foreground: #ffffff;
+    --destructive: #ef4444;
+    --border: rgba(255, 255, 255, 0.08);
+    --input: rgba(255, 255, 255, 0.02);
+    --ring: #5e6ad2;
+    --chart-1: #5e6ad2;
+    --chart-2: #7170ff;
+    --chart-3: #828fff;
+    --chart-4: #10b981;
+    --chart-5: #f7f8f8;
+    --radius: 0.5rem;
+    --sidebar: #0f1011;
+    --sidebar-foreground: #f7f8f8;
+    --sidebar-primary: #5e6ad2;
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: rgba(255, 255, 255, 0.04);
+    --sidebar-accent-foreground: #f7f8f8;
+    --sidebar-border: rgba(255, 255, 255, 0.08);
+    --sidebar-ring: #5e6ad2;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv01", "ss03";
+  }
+  html {
+    @apply font-sans;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}

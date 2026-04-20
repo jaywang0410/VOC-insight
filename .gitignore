@@ -1,0 +1,48 @@
+# Dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# Production build
+dist
+build
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode
+.idea
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+
+# Claude Code local config
+.claude/
+.omc/
+
+# Database
+data.db
+*.db
+
+# Office temp files
+~$*
+
+# TypeScript
+tsconfig.tsbuildinfo
+
+# Agent state
+.agent_state/
